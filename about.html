@@ -11,20 +11,68 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500&text=%E7%82%B9&display=swap">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body>
+<body class="about-page">
+<svg class="dim-bg" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="dimtile" width="620" height="620" patternUnits="userSpaceOnUse">
+      <g class="c">
+        <circle cx="110" cy="120" r="46"/>
+        <line class="cl" x1="50" y1="120" x2="170" y2="120"/><line class="cl" x1="110" y1="60" x2="110" y2="180"/>
+        <line x1="142.5" y1="87.5" x2="185" y2="45"/><line x1="185" y1="45" x2="232" y2="45"/>
+        <path class="ah" d="M142.5,87.5 l3,-9 l6,6z"/>
+        <circle cx="390" cy="80" r="22"/>
+        <line class="cl" x1="360" y1="80" x2="420" y2="80"/><line class="cl" x1="390" y1="50" x2="390" y2="110"/>
+        <line x1="406" y1="64" x2="432" y2="38"/><line x1="432" y1="38" x2="466" y2="38"/>
+        <path class="ah" d="M406,64 l2,-8 l6,6z"/>
+        <circle cx="440" cy="360" r="78"/>
+        <line class="cl" x1="350" y1="360" x2="530" y2="360"/><line class="cl" x1="440" y1="270" x2="440" y2="450"/>
+        <line x1="364" y1="258" x2="516" y2="258"/>
+        <line x1="362" y1="264" x2="362" y2="344"/><line x1="518" y1="264" x2="518" y2="344"/>
+        <path class="ah" d="M364,258 l9,-4 v8z M516,258 l-9,-4 v8z"/>
+        <circle cx="170" cy="430" r="30"/>
+        <path class="heart" d="M170,440 c-12,-9 -14,-15 -10,-19 c4,-4 9,-2 10,2 c1,-4 6,-6 10,-2 c4,4 2,10 -10,19z"/>
+        <line x1="191" y1="451" x2="226" y2="486"/><line x1="226" y1="486" x2="262" y2="486"/>
+        <path class="ah" d="M191,451 l8,3 l-5,5z"/>
+        <circle cx="560" cy="560" r="14"/>
+        <circle cx="40" cy="300" r="12"/>
+        <line class="cl" x1="22" y1="300" x2="58" y2="300"/><line class="cl" x1="40" y1="282" x2="40" y2="318"/>
+      </g>
+      <g class="t">
+        <text x="190" y="39">Ø92.00</text>
+        <text x="434" y="32">Ø44</text>
+        <text x="400" y="250">Ø156.00</text>
+        <text x="228" y="480">Ø ♡</text>
+      </g>
+      <g class="d"><circle cx="300" cy="200" r="3"/><circle cx="560" cy="180" r="2.5"/><circle cx="80" cy="560" r="3"/><circle cx="300" cy="590" r="2"/></g>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#dimtile)"/>
+</svg>
 <nav class="site-nav wrap" aria-label="Main">
   <a href="index.html">Home</a>
+  <a href="about.html" aria-current="page">About</a>
   <a href="design-teams/index.html">Design Teams</a>
   <a href="course-projects/index.html">Course Projects</a>
-  <a href="about.html" aria-current="page">About</a>
   <a href="contact.html">Contact</a>
 </nav>
 
 <main class="wrap">
-  <header class="page-head" style="padding-top:44px">
-    <p class="eyebrow mono">About</p>
-    <h1>About me</h1>
-    <p class="lede">I'm a second-year Mechanical Engineering student at the University of Toronto, minoring in Bioengineering and Engineering Business. I love design, problem solving, and figuring out how things work.</p>
+  <header class="page-head about-head" style="padding-top:44px">
+    <div class="about-intro">
+      <h1>About me</h1>
+      <p class="lede">Hello! I am a Mech Eng student. I love smart dimensioning circles on SolidWorks. I think that's what's called the dianemeter.</p>
+      <p>I'm in second year at the University of Toronto, minoring in Bioengineering and Engineering Business.</p>
+    </div>
+    <figure class="about-photo">
+      <svg class="dim-line" viewBox="0 0 300 28" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="1" y1="4" x2="1" y2="27"/><line x1="299" y1="4" x2="299" y2="27"/>
+        <line x1="2" y1="16" x2="298" y2="16"/>
+        <path d="M2,16 l9,-4 v8z M298,16 l-9,-4 v8z"/>
+      </svg>
+      <span class="dim-label mono" aria-hidden="true">Ø dianemeter</span>
+      <img src="assets/img/about/solidworks-workshop.jpg" alt="Diane at a SolidWorks workshop, smiling and making a square with her hands in front of a computer showing a 3D box." width="1000" height="1000">
+      <figcaption>Me at a SolidWorks workshop. Unfortunately, I was CADding a cube.</figcaption>
+    </figure>
   </header>
 
   <div class="prose" style="padding-block:28px 20px">
