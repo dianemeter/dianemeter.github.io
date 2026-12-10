@@ -341,3 +341,7 @@ img.fb{width:100%;height:auto;border-radius:8px;background:#fff;padding:6px 4px;
 @media (max-width:760px){.about-head{grid-template-columns:1fr;gap:22px}.about-photo{max-width:420px}}
 @media (min-width:900px){.dim-bg{-webkit-mask-image:linear-gradient(90deg,#000 0,#000 6%,rgba(0,0,0,.35) 13%,rgba(0,0,0,.35) 70%,#000 80%);mask-image:linear-gradient(90deg,#000 0,#000 6%,rgba(0,0,0,.35) 13%,rgba(0,0,0,.35) 70%,#000 80%)}}
 @media (max-width:899px){.dim-bg{opacity:.14}}
+
+/* Home: three pink dots under the name */
+.hero-dots{display:flex;gap:14px;justify-content:center;margin:6px 0 0}
+.hero-dots span{width:12px;height:12px;border-radius:50%;background:var(--rose)}
