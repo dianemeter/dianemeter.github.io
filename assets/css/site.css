@@ -326,7 +326,8 @@ img.fb{width:100%;height:auto;border-radius:8px;background:#fff;padding:6px 4px;
 .dim-bg .c line,.dim-bg .c circle{fill:none;stroke:var(--rose);stroke-width:1.2}
 .dim-bg .c .cl{stroke-dasharray:10 3 2 3;stroke-width:.9}
 .dim-bg .ah{fill:var(--rose);stroke:none}
-.dim-bg .heart{fill:var(--rose);stroke:none;opacity:.8}
+.dim-bg .c .heart{fill:var(--rose);stroke:none;opacity:.8}
+.dim-bg .c .smile{fill:none;stroke:var(--rose);stroke-width:2;stroke-linecap:round}
 .dim-bg .t text{font-family:var(--mono);font-size:13px;fill:var(--rose);letter-spacing:.04em}
 .dim-bg .d circle{fill:var(--gold-soft);stroke:none}
 .about-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:44px;align-items:center}
