@@ -340,3 +340,15 @@ img.fb{width:100%;height:auto;border-radius:8px;background:#fff;padding:6px 4px;
 @media (max-width:760px){.about-head{grid-template-columns:1fr;gap:22px}.about-photo{max-width:420px}}
 @media (min-width:900px){.dim-bg{-webkit-mask-image:linear-gradient(90deg,#000 0,#000 6%,rgba(0,0,0,.35) 13%,rgba(0,0,0,.35) 70%,#000 80%);mask-image:linear-gradient(90deg,#000 0,#000 6%,rgba(0,0,0,.35) 13%,rgba(0,0,0,.35) 70%,#000 80%)}}
 @media (max-width:899px){.dim-bg{opacity:.14}}
+
+/* Dimensioned dots (the dianemeter theme) */
+.dimdots{margin:4px 0 0;line-height:0}
+.dimdots svg{width:250px;height:60px;overflow:visible}
+.dimdots .dot{fill:var(--rose)}
+.dimdots line,.dimdot line{stroke:var(--rose);stroke-width:1.3}
+.dimdots .ah,.dimdot .ah{fill:var(--rose)}
+.dimdots text{font-family:var(--mono);font-size:12.5px;fill:var(--rose);letter-spacing:.05em}
+.dimdot{display:inline-block;width:.26em;height:1em;vertical-align:baseline;margin-left:.04em}
+.dimdot svg{width:100%;height:100%;overflow:visible;display:block}
+.dimdot .dot{fill:currentColor}
+.dimdot text{font-family:var(--mono);font-size:21px;fill:var(--rose);letter-spacing:.05em}
